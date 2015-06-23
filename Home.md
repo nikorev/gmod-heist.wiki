@@ -1,1 +1,1 @@
-Welcome to the gmod-heist wiki!
+Welcome to the gmod-heist wiki! During the time of creating, the wiki only contains a roadmap and ideas page, but we do plan on adding more as development progresses.
