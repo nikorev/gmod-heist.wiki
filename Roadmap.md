@@ -12,4 +12,4 @@ Welcome to the gmod-heist wiki! This page contains the roadmap we have planned f
 * HUD (IN PROGRESS)
 * Money
 * Doors with locked and unlocked 3d2d images
-* Drill
+* Drill to unlock doors
